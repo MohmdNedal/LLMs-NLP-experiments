@@ -8,7 +8,7 @@ I used google colab
 
 ========================
 
-# Task 1
+# Text generation
 
 ### Model Used:
 gpt2
@@ -18,7 +18,7 @@ python text_generation.py
 
 ========================
 
-# Task 2
+# Summarization and QA
 
 ### Model Used:
 facebook/bart-large-cnn: for summarization
@@ -31,7 +31,7 @@ Check article file "article.txt" is in the same directory.
 
 ========================
 
-# Task 3
+# Fine tuning
 
 ### Model Used:
 distilgpt2
